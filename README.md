@@ -44,24 +44,6 @@ The server runs on the port configured in `server.js` (default often 3000).
 
 (See route files in `routes/` for full details and payload formats.)
 
-## Screenshots
-Add screenshots to illustrate UI, API responses, or logs.
-
-How to add screenshots to this README:
-1. Create a `screenshots/` folder in the project root.
-2. Save images into that folder (e.g., `screenshots/assignments-list.png`).
-3. Reference them in this README using standard Markdown image syntax.
-
-Example Markdown to embed a screenshot:
-
-```md
-![Assignments list](screenshots/assignments-list.png)
-```
-
-Tips:
-- Use clear filenames (e.g., `submissions-create.png`).
-- Prefer PNG for sharp UI captures.
-- Keep images under 2MB for repo friendliness.
 
 ## Contributing
 Open an issue or submit a PR with changes.
